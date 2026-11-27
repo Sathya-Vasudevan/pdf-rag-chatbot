@@ -6,9 +6,15 @@ This project is a PDF-based Question Answering Chatbot built using Retrieval-Aug
 
 It allows users to upload a PDF document and ask questions about its contents. The application retrieves relevant information from the document and uses a locally running AI model to generate answers based on the retrieved content.
 
-## Application Screenshot
+## Application Screenshots
+
+### Home Page
 
 ![PDF RAG Chatbot Home Page](screenshots/home-page.png)
+
+### Chatbot Answer
+
+![PDF RAG Chatbot Answer](screenshots/chatbot-answer.png)
 
 ## Features
 
