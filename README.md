@@ -6,6 +6,10 @@ This project is a PDF-based Question Answering Chatbot built using Retrieval-Aug
 
 It allows users to upload a PDF document and ask questions about its contents. The application retrieves relevant information from the document and uses a locally running AI model to generate answers based on the retrieved content.
 
+## Application Screenshot
+
+![PDF RAG Chatbot Home Page](screenshots/home-page.png)
+
 ## Features
 
 - Upload and process PDF documents.
@@ -52,8 +56,8 @@ It allows users to upload a PDF document and ask questions about its contents. T
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd rag-app
+git clone https://github.com/Sathya-Vasudevan/pdf-rag-chatbot.git
+cd pdf-rag-chatbot
 ```
 
 ### Step 2: Create a virtual environment
@@ -105,3 +109,4 @@ Open the local URL displayed in the terminal to access the chatbot.
 ## Author
 
 Developed as a portfolio project to explore Python, AI, semantic search and Retrieval-Augmented Generation.
+
