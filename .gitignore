@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.env
+
+# ChromaDB database
+chroma_db/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Operating system
+.DS_Store
+
+# IDE
+.vscode/
+
+# Temporary files
+*.log
+
+# Uploaded test document
+uploaded.pdf
